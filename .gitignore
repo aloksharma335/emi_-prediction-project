@@ -1,0 +1,46 @@
+# Large data files
+*.csv
+!requirements.txt
+
+# Model artifacts
+models/artifacts/
+mlruns/
+*.joblib
+*.pkl
+*.model
+
+# MLflow
+mlflow.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# EDA outputs (optional - can be regenerated)
+eda_outputs/
+
+# Generated data
+financial_data_cleaned.csv
+emi_prediction_dataset.csv
+
+# Old/backup files
+*.bak
+*.backup
+

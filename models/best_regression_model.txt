@@ -1,0 +1,2 @@
+Best Model: XGBoost
+R²: 0.9833
